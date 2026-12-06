@@ -1,0 +1,49 @@
+mes_num,mes,campana,prenda,unidades_vendidas,stock_disponible,precio_unit_pen,costo_unit_pen
+1,Enero,Verano / Liquidación,Polos algodón,1210,924,27.45,14.1
+1,Enero,Verano / Liquidación,Casacas y buzos,365,410,71.27,34.51
+1,Enero,Verano / Liquidación,Pantalones y denim,725,556,52.6,29.02
+1,Enero,Verano / Liquidación,Camisas y blusas,533,458,42.9,21.6
+2,Febrero,Campaña Escolar,Polos algodón,1176,1263,29.09,13.78
+2,Febrero,Campaña Escolar,Casacas y buzos,434,492,67.15,34.76
+2,Febrero,Campaña Escolar,Pantalones y denim,896,838,51.85,27.83
+2,Febrero,Campaña Escolar,Camisas y blusas,741,802,43.63,21.99
+3,Marzo,Campaña Escolar,Polos algodón,1048,1347,27.77,14.58
+3,Marzo,Campaña Escolar,Casacas y buzos,520,567,71.05,36.28
+3,Marzo,Campaña Escolar,Pantalones y denim,775,601,52.65,28.39
+3,Marzo,Campaña Escolar,Camisas y blusas,573,503,40.37,21.02
+4,Abril,Otoño / Transición,Polos algodón,843,801,27.74,14.08
+4,Abril,Otoño / Transición,Casacas y buzos,630,797,69.45,36.39
+4,Abril,Otoño / Transición,Pantalones y denim,614,707,52.27,28.65
+4,Abril,Otoño / Transición,Camisas y blusas,636,701,42.47,21.9
+5,Mayo,Invierno / Abrigo,Polos algodón,718,845,27.31,13.82
+5,Mayo,Invierno / Abrigo,Casacas y buzos,812,729,66.18,37.59
+5,Mayo,Invierno / Abrigo,Pantalones y denim,754,696,55.19,28.7
+5,Mayo,Invierno / Abrigo,Camisas y blusas,575,576,41.12,20.96
+6,Junio,Invierno / Abrigo,Polos algodón,644,576,28.4,15.08
+6,Junio,Invierno / Abrigo,Casacas y buzos,853,743,72.06,36.03
+6,Junio,Invierno / Abrigo,Pantalones y denim,657,510,51.95,29.37
+6,Junio,Invierno / Abrigo,Camisas y blusas,547,537,40.19,21.25
+7,Julio,Fiestas Patrias,Polos algodón,1142,1189,29.59,15.02
+7,Julio,Fiestas Patrias,Casacas y buzos,535,613,69.7,36.13
+7,Julio,Fiestas Patrias,Pantalones y denim,771,850,51.96,28.81
+7,Julio,Fiestas Patrias,Camisas y blusas,678,864,43.95,20.99
+8,Agosto,Primavera / Transición,Polos algodón,828,702,29.41,15.04
+8,Agosto,Primavera / Transición,Casacas y buzos,459,506,69.16,34.75
+8,Agosto,Primavera / Transición,Pantalones y denim,658,689,55.93,29.09
+8,Agosto,Primavera / Transición,Camisas y blusas,497,461,39.99,22.42
+9,Setiembre,Primavera / Transición,Polos algodón,1023,1235,27.55,13.86
+9,Setiembre,Primavera / Transición,Casacas y buzos,448,569,65.24,35.95
+9,Setiembre,Primavera / Transición,Pantalones y denim,622,727,55.85,27.92
+9,Setiembre,Primavera / Transición,Camisas y blusas,627,660,41.12,22.3
+10,Octubre,Pre-Campaña Navideña,Polos algodón,1111,963,28.26,14.83
+10,Octubre,Pre-Campaña Navideña,Casacas y buzos,379,349,72.04,36.54
+10,Octubre,Pre-Campaña Navideña,Pantalones y denim,798,826,52.02,28.2
+10,Octubre,Pre-Campaña Navideña,Camisas y blusas,690,741,40.96,20.9
+11,Noviembre,Campaña Navideña,Polos algodón,1230,1349,27.31,15.09
+11,Noviembre,Campaña Navideña,Casacas y buzos,468,369,66.38,36.61
+11,Noviembre,Campaña Navideña,Pantalones y denim,908,747,56.86,29.21
+11,Noviembre,Campaña Navideña,Camisas y blusas,814,962,43.63,20.83
+12,Diciembre,Campaña Navideña,Polos algodón,1412,1394,27.9,14.45
+12,Diciembre,Campaña Navideña,Casacas y buzos,482,540,71.96,34.55
+12,Diciembre,Campaña Navideña,Pantalones y denim,1043,977,56.42,28.27
+12,Diciembre,Campaña Navideña,Camisas y blusas,851,848,41.85,21.02
