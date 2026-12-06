@@ -1,6 +1,6 @@
 # Demanda Textil Estacional en Gamarra: Análisis en Python para el ODS 8
 
-Prototipo beta desarrollado para el curso **ISC Python: Programación y Análisis de Datos** (Código: `U20251G534`). Simula la estacionalidad mensual de prendas en Gamarra y clasifica decisiones de lote para apoyar la productividad y sostenibilidad de las MYPES (ODS 8).
+Prototipo beta desarrollado para el curso **ISC Python: Programación y Análisis de Datos**. Simula la estacionalidad mensual de prendas en Gamarra y clasifica decisiones de lote para apoyar la productividad y sostenibilidad de las MYPES (ODS 8).
 
 ## Ejecución local
 
